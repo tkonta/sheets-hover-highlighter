@@ -24,7 +24,7 @@
     "package-chrome": "npm run release-chrome && node tools/archive.ts chrome"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.6",
+    "@biomejs/biome": "^2.6.9",
     "@types/chrome": "^0.3.7",
     "@types/node": "^26.6.6",
     "typescript": "^7.0.2",
